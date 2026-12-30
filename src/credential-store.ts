@@ -39,7 +39,7 @@ function validatePiCredential(value: unknown): value is Credential {
   if (proxyMatch === null) return false
   try {
     const host = new URL(`https://${proxyMatch[1]}`).hostname
-    if (host !== 'proxy.individual.githubcopilot.com') return false
+    if (host !== 'proxy.individual.githubcopilot.com' && host !== 'proxy.business.githubcopilot.com') return false
   } catch {
     return false
   }
